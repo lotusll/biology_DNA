@@ -1,0 +1,7 @@
+{
+  "name": "Livets Kod: DNA & Urscellen",
+  "description": "En interaktiv pedagogisk app för årskurs 7 om DNA, livets uppkomst och cellers utveckling med inbyggd röstförklaring.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
