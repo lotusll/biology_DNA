@@ -4,12 +4,13 @@ export interface ContentSection {
   title: string;
   shortTitle: string;
   content: string;
-  visualType: 'dna' | 'earth' | 'cell' | 'evolution';
+  visualType: 'dna' | 'earth' | 'cell' | 'evolution' | 'comparison';
 }
 
 export enum VisualType {
   DNA = 'dna',
   EARTH = 'earth',
   CELL = 'cell',
-  EVOLUTION = 'evolution'
+  EVOLUTION = 'evolution',
+  COMPARISON = 'comparison'
 }

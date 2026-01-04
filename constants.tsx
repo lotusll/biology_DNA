@@ -36,5 +36,12 @@ export const SECTIONS: ContentSection[] = [
     shortTitle: 'Evolution',
     visualType: 'evolution',
     content: `De första varelserna saknade cellkärna. Men så kom fotosyntesen: blågröna bakterier började använda solljus och släppte ut syre. Detta ledde till syrerevolutionen. Mer effektiva celler med en skyddad cellkärna kunde sedan bildas genom endosymbios. Det är dessa celler du är gjord av idag!`
+  },
+  {
+    id: 'comparison',
+    title: 'Växtceller och djurceller',
+    shortTitle: 'Växt vs Djur',
+    visualType: 'comparison',
+    content: `När man jämför djur och växtceller ser man att de har båda likheter och olikheter. Båda har ett tunt cellmembran, men utanför växtcellens membran finns dessutom en hård cellvägg som ger stöd åt växten. Inuti växtcellen finns även ett stort cellsaftrum med vatten. Om växten slokar finns det för lite vatten där. I växternas celler finns också kloroplaster med grönt klorofyll. De här tre delarna saknas i djurcellen. En del som finns i nästan alla celler utom hos bakterier är cellkärna. De innehåller arvsanlagen, DNA, med all den information som bestämmer vad som ska hända i cellen och hur organismen ska utvecklas.`
   }
 ];
